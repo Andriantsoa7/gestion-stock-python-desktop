@@ -43,12 +43,14 @@ L’application enregistre ses données dans une base SQLite locale.
 - fpdf2
 
 ## Structure du projet
-- `app.py` : interface graphique principale
-- `database.py` : création et préparation de la base SQLite
-- `gestion_stock.py` : logique métier et opérations sur les données
-- `paths.py` : gestion des chemins de l’application, utile aussi pour le build
-- `requirements.txt` : dépendances Python
-- `run_app.bat` : lancement rapide sous Windows
+src/
+├── app.py : interface graphique principale
+├── database.py : gestion de la base SQLite
+├── gestion_stock.py : logique métier
+├── requirements.txt : dépendances Python
+├── run_app.bat : lancement rapide sous Windows
+└── paths.py : gestion des chemins
+
 
 ## Installation et lancement
 ### 1. Cloner ou télécharger le projet
