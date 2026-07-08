@@ -1,5 +1,15 @@
 # Application de gestion de stock
 
+## Téléchargement
+
+La dernière version de l'application Windows est disponible dans la section Releases.
+
+Télécharger :
+- Gestion Stock Python v1.0.0
+- gestion-stock.exe
+
+Aucune installation de Python n'est nécessaire pour utiliser l'exécutable.
+
 ## Présentation
 Cette application desktop permet de gérer simplement un stock de produits à partir d’une interface graphique en Python.
 
