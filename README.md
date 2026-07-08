@@ -10,6 +10,11 @@ Télécharger :
 
 Aucune installation de Python n'est nécessaire pour utiliser l'exécutable.
 
+## Version
+Version actuelle : v1.0.0
+
+Première version stable de l'application desktop.
+
 ## Présentation
 Cette application desktop permet de gérer simplement un stock de produits à partir d’une interface graphique en Python.
 
@@ -89,7 +94,7 @@ Ces dossiers sont ignorés par Git afin de ne pas mélanger les données d’uti
 - les quantités doivent être des nombres entiers valides
 - le PDF est généré localement dans le dossier `rapports/`
 
-## Améliorations apportées
+## Points techniques réalisés
 - meilleure organisation des chemins de fichiers
 - base de données stockée proprement dans un dossier dédié
 - validation renforcée des quantités et des champs
